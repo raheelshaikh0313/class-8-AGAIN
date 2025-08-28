@@ -1,0 +1,57 @@
+body {background-color: antiquewhite;}
+Header {
+    background-color:rgb(250, 215, 244);
+    
+}
+
+h1{
+    color: rgb(45, 31, 231);
+    background-color: rgb(232, 214, 243);
+    text-align: center;
+    text-decoration: green double underline;
+   
+  
+}
+
+#class{
+    color: rgb(15, 79, 109);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#about{
+    color: rgb(138, 46, 92);
+    text-align: center;
+    font-family: arial;
+    line-height: 30px;
+}
+#contact{
+    color: rgb(28, 80, 28);
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#service{
+    color: rgb(12, 109, 109);
+    text-align: center;
+    font-family:sans-serif;
+}
+button{
+    background-color:blue;
+    font-size: 25px;
+}
+div {
+    text-align: center;
+}
+a {
+    text-decoration-line: none;
+    color:yellow;
+    font-weight: bolder;
+}
+video{
+    text-align: center;
+}
+footer{
+    color:rgb(83, 13, 97);
+    text-transform: capitalize;
+    font-size: larger;
+}
+
